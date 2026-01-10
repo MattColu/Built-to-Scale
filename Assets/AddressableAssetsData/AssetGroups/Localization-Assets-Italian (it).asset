@@ -1,0 +1,65 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Localization-Assets-Italian (it)
+  m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
+  m_GroupName: Localization-Assets-Italian (it)
+  m_GUID: 97788dd80df76ad43bda4321355ae8de
+  m_SerializeEntries:
+  - m_GUID: 04de50d92e1e15f4e9cde7ae6839fd57
+    m_Address: RetryBubble_ITA
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-it
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 345592b9b9513164e8a302b8f0148460
+    m_Address: MainMenu_Voto
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-it
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7a4f8dfe5e36974438b294ab0d617548
+    m_Address: MainMenu_Ottimo
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-it
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c9c151964c365ad40862bfcfdb3674ef
+    m_Address: MainMenu_Bene
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-it
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ce413afcfb1800d49abac2ad99d93db6
+    m_Address: MoltoBene
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-it
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e70311b0afa94d446ac30f69d0ec694a
+    m_Address: Riprova
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-it
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fb4f0f4dfca520f4a95b2415c5ff5fdf
+    m_Address: Ottimo
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-it
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 1
+  m_Settings: {fileID: 11400000, guid: dbdb78d73e0369044973d6d18c20835a, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 25b95f5f7f6757246839a2b30c89a3c3, type: 2}
+    - {fileID: 11400000, guid: 3020b39bbc432a94e83141704828709d, type: 2}

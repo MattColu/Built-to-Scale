@@ -1,0 +1,99 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: Rank Images Shared Data
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.SharedTableData
+  m_TableCollectionName: Rank Images
+  m_TableCollectionNameGuidString: b629f602b8348714c8f50dd795eb5f97
+  m_Entries:
+  - m_Id: 14224543744
+    m_Key: try_again
+    m_Metadata:
+      m_Items: []
+  - m_Id: 772076556288
+    m_Key: ok
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5076661391360
+    m_Key: superb
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1329128725712896
+    m_Key: retry_bubble
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6359334304403456
+    m_Key: mainmenu_rank
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6359438545440768
+    m_Key: mainmenu_ok
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6359788920819712
+    m_Key: mainmenu_superb
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7118892662087680
+    m_Key: mainmenu_empty
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items:
+    - rid: 2639282343907688661
+  m_KeyGenerator:
+    rid: 2639282343907688658
+  references:
+    version: 2
+    RefIds:
+    - rid: 2639282343907688658
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1765758354545
+    - rid: 2639282343907688661
+      type: {class: AssetTypeMetadata, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries:
+        - m_KeyId: 14224543744
+          m_TableCodes:
+          - en
+          - it
+        - m_KeyId: 772076556288
+          m_TableCodes:
+          - en
+          - it
+        - m_KeyId: 5076661391360
+          m_TableCodes:
+          - it
+          - en
+        - m_KeyId: 1329128725712896
+          m_TableCodes:
+          - en
+          - it
+        - m_KeyId: 6359334304403456
+          m_TableCodes:
+          - it
+          - en
+        - m_KeyId: 6359438545440768
+          m_TableCodes:
+          - en
+          - it
+        - m_KeyId: 6359788920819712
+          m_TableCodes:
+          - it
+          - en
+        - m_KeyId: 7118892662087680
+          m_TableCodes:
+          - en
+          - it
+        m_TypeString: UnityEngine.Texture2D, UnityEngine.CoreModule, Version=0.0.0.0,
+          Culture=neutral, PublicKeyToken=null

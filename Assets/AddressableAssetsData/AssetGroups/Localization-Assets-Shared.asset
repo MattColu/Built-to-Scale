@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Localization-Assets-Shared
+  m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
+  m_GroupName: Localization-Assets-Shared
+  m_GUID: 074cf2aea805b0647b8e49ab4a545aa0
+  m_SerializeEntries:
+  - m_GUID: 21acaed0e773ef54dba5562384ae707b
+    m_Address: Assets/Localization/Main Menu Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9b000c84fcf985b4fb1552420e483bd8
+    m_Address: MainMenu_NoRank
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+    - Locale-it
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b629f602b8348714c8f50dd795eb5f97
+    m_Address: Assets/Localization/Rank Images Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d71b2942b88d8514ab1db194fa10bf3b
+    m_Address: Assets/Localization/Rank Text Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 1
+  m_Settings: {fileID: 11400000, guid: dbdb78d73e0369044973d6d18c20835a, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 6f0a6485b60e0694f947ceb12ec94c27, type: 2}
+    - {fileID: 11400000, guid: 39db9704fd150b64780e01fcc3cece5c, type: 2}

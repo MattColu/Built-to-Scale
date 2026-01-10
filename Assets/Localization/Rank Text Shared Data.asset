@@ -1,0 +1,80 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: Rank Text Shared Data
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.SharedTableData
+  m_TableCollectionName: Rank Text
+  m_TableCollectionNameGuidString: d71b2942b88d8514ab1db194fa10bf3b
+  m_Entries:
+  - m_Id: 8436404224
+    m_Key: try_again_text
+    m_Metadata:
+      m_Items: []
+  - m_Id: 512658853888
+    m_Key: try_again_hint
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12205061394432
+    m_Key: ok_text_0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8167989268480
+    m_Key: ok_text_1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11361024823296
+    m_Key: ok_text_2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11868724350976
+    m_Key: ok_text_3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1583636631552
+    m_Key: good_basics_text
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4187066290176
+    m_Key: good_dark_text
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3916403658752
+    m_Key: good_ending_text
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10089219575808
+    m_Key: epilogue_try_again_text
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10450122657792
+    m_Key: epilogue_ok_text
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11237984915456
+    m_Key: epilogue_superb_text
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1338396610826240
+    m_Key: title
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 2639282343907688657
+  references:
+    version: 2
+    RefIds:
+    - rid: 2639282343907688657
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1765754683114

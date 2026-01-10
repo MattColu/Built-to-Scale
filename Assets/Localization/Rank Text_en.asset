@@ -1,0 +1,75 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Rank Text_en
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: d71b2942b88d8514ab1db194fa10bf3b, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 8436404224
+    m_Localized: You're not quite there yet.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 512658853888
+    m_Localized: Don't focus too much on visuals.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1583636631552
+    m_Localized: 'Basics: Mastered!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3916403658752
+    m_Localized: Way to nail the ending!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4187066290176
+    m_Localized: You did great in the dark!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8167989268480
+    m_Localized: I don't know...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10089219575808
+    m_Localized: Looks like you had a rough day...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10450122657792
+    m_Localized: Sometimes, being OK is good enough.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11237984915456
+    m_Localized: Looking good!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11361024823296
+    m_Localized: Good enough...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11868724350976
+    m_Localized: I guess that was all right.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12205061394432
+    m_Localized: Hmm...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1338396610826240
+    m_Localized: Built to Scale Results
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []
